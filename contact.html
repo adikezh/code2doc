@@ -1,0 +1,65 @@
+<!-- Contact Section -->
+<section id="contact" class="section contact">
+    <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-grid">
+            <div class="contact-info fade-in">
+                <h3>Let's work together</h3>
+                <p>Feel free to reach out for collaborations, freelance opportunities, or just to say hello.</p>
+
+                <div class="contact-item">
+                    <div class="contact-icon" aria-hidden="true">@</div>
+                    <div>
+                        <strong>Email</strong>
+                        <p>hello@alexdev.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon" aria-hidden="true">&#9742;</div>
+                    <div>
+                        <strong>Phone</strong>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon" aria-hidden="true">&#9873;</div>
+                    <div>
+                        <strong>Location</strong>
+                        <p>San Francisco, CA</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contact-form" class="contact-form slide-right" novalidate>
+                <div class="form-group">
+                    <input type="text" name="name" id="contact-name" placeholder=" " required minlength="2" maxlength="100" autocomplete="name">
+                    <label for="contact-name">Your Name</label>
+                    <span class="form-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" name="email" id="contact-email" placeholder=" " required autocomplete="email">
+                    <label for="contact-email">Your Email</label>
+                    <span class="form-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" name="subject" id="contact-subject" placeholder=" " required minlength="3" maxlength="200">
+                    <label for="contact-subject">Subject</label>
+                    <span class="form-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <textarea name="message" id="contact-message" placeholder=" " required minlength="10" maxlength="500" rows="5"></textarea>
+                    <label for="contact-message">Your Message</label>
+                    <span class="form-error"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <div class="form-success">Your message has been sent!</div>
+            </form>
+        </div>
+    </div>
+</section>
