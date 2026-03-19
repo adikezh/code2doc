@@ -1,0 +1,15 @@
+language: "ru"
+tone: "formal"
+code_languages:
+  - "javascript"
+doc_paths:
+  - "docs/"
+  - "README.md"
+pr_comment:
+  enabled: true
+  auto_sync: false
+pr_actions:
+  - "all"
+cache:
+  enabled: true
+  ttl: 3600
